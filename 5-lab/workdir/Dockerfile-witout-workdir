@@ -1,0 +1,5 @@
+FROM ubuntu:latest
+
+COPY Dockerfile .
+
+CMD [ "sleep", "3600" ]
