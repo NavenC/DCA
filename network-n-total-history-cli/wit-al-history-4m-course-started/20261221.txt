@@ -1,0 +1,920 @@
+    1  ip addr
+    2  exit
+    3  whoami
+    4  pwd
+    5  ip addr
+    6  exit
+    7  systemctl status docker
+    8  ip link
+    9  cat /etc/os-release 
+   10  sudo su -
+   11  shutdown
+   12  datetimectl
+   13  time
+   14  date
+   15  ip addr
+   16  shutdown
+   17  date
+   18  systemctl status docker
+   19  docker network ls
+   20  sudo su -
+   21  ip addr
+   22  hostname
+   23  sudo su -
+   24  cat /etc/os-release 
+   25  $ sudo apt update
+   26  $ sudo apt install software-properties-common
+   27  $ sudo add-apt-repository --yes --update ppa:ansible/ansible
+   28  $ sudo apt install ansible
+   29  sudo apt update
+   30  sudo apt install software-properties-common
+   31  sudo add-apt-repository --yes --update ppa:ansible/ansible
+   32  sudo apt install ansible
+   33  ansible version
+   34  ansible -version
+   35  ansible --version
+   36  
+   37  
+   38  ls
+   39  ll
+   40  python3
+   41  mkdir -p aws-ansible
+   42  cd aws-ansible/
+   43  vim create-aws-serv.yaml
+   44  ansible-playbook create-aws-serv.yaml 
+   45  sudo apt update
+   46  sudo apt install python3-pip
+   47  top -aux
+   48  top
+   49  ps -ef
+   50  ps -ef | grep 3072
+   51  sudo apt install python3-pip
+   52  pip --version
+   53  pip3 --version
+   54  sudo apt install python3-pip
+   55  pip3 install boto3
+   56  ansible-playbook create-aws-serv.yaml 
+   57  aws configure
+   58  cat /etc/os-release 
+   59  cd /proc/
+   60  ls
+   61  cat cpuinfo 
+   62  cd
+   63  curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"
+   64  unzip awscliv2.zip
+   65  sudo ./aws/install
+   66  sudo apt install unzip
+   67  ll
+   68  unzip awscliv2.zip
+   69  sudo ./aws/install
+   70  aws --version
+   71  ansible-playbook create-aws-serv.yaml 
+   72  ls
+   73  cd aws-ansible/
+   74  ansible-playbook create-aws-serv.yaml 
+   75  aws configure
+   76  ansible-playbook create-aws-serv.yaml 
+   77  ll
+   78  cat keypair_aws_ansible 
+   79  ansible-galaxy collection list
+   80  ansible-galaxy collection list | grep -i aws
+   81  ll
+   82  vim create-aws-serv.yaml 
+   83  ansible-playbook create-aws-serv.yaml 
+   84  ip addr
+   85  ip route
+   86  ip route | grep default
+   87  ip route | grep default | awk '{ print $5 }'
+   88  {ip route | grep default | awk '{ print $5 }'}.chomp
+   89  ip route | grep default | awk '{ print $5 }'
+   90  $(ip route | grep default | grep -Pv '10\.\d+\.\d+\.\d+' | awk '{ print $9 }')
+   91  ip route
+   92  ip route | grep default
+   93  ip route | grep default | grep -Pv '10\.\d+\.\d+\.\d+'
+   94  ip route | grep default | grep -Pv '10\.\d+\.\d+\.\d+' | awk '{print $9}'
+   95  ip addr | grep -Pv '10\.\d+\.\d+\.\d+'
+   96  echo 192.168.1.6 | awk 'BEGIN {FS="."} ; { printf("%s.%s.%s", $1, $2, $3) }
+   97  '
+   98  echo 192.168.1.6 | awk 'BEGIN {FS="."} ; { printf("%s.%s.%s", $1, $2, $3) }'
+   99  ls /usr/local/bin/ | grep -i ^p
+  100  ls /usr/local/bin/ | grep -i p
+  101  cat /etc/hosts
+  102  hostname
+  103  cat /etc/systemd/resolved.conf 
+  104  grep PasswordAuthentication /etc/ssh/sshd_config
+  105  cd /etc/ssh
+  106  ls
+  107  cd sshd_config.d
+  108  ls
+  109  cd ..
+  110  cd ssh_config.d
+  111  ls
+  112  systemctl status docker
+  113  sudo su -
+  114  for pkg in docker.io docker-doc docker-compose docker-compose-v2 podman-docker containerd runc; do sudo apt-get remove $pkg; done
+  115  systemctl status docker
+  116  sudo su -
+  117  systemctl status docker
+  118  cat /etc/os-release 
+  119  sudo apt-get update
+  120  sudo apt-get install ca-certificates curl
+  121  sudo install -m 0755 -d /etc/apt/keyrings
+  122  sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+  123  ls
+  124  ll
+  125  sudo chmod a+r /etc/apt/keyrings/docker.asc
+  126  echo   "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
+  127    $(. /etc/os-release && echo "${UBUNTU_CODENAME:-$VERSION_CODENAME}") stable" |   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+  128  sudo apt-get update
+  129  sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
+  130  sudo systemctl status docker
+  131  sudo docker run hello-world
+  132  docker images
+  133  cat /etc/group
+  134  usrmod --help
+  135  usermod --help
+  136  man usermod
+  137  usermod -aG docker naven
+  138  sudo usermod -aG docker naven
+  139  docker images
+  140  docker image
+  141  id naven
+  142  sudo su -
+  143  docker image
+  144  docker images
+  145  exit
+  146  ip addr
+  147  docker images
+  148  docker ps
+  149  docker ps -a
+  150  docker images
+  151  docker inspect hello-world
+  152  docker images
+  153  docker pull nginx
+  154  docker images
+  155  docker pull nginx:mainline-perl
+  156  docker images
+  157  docker run --name myweb -p 7090:80 -d nginx
+  158  docker ps
+  159  docker stop 8037e5a88615
+  160  docker ps
+  161  docker ps -a
+  162  docker start myweb
+  163  docker ps
+  164  ps -ef
+  165  ps -ef | grep 3647
+  166  ps -ef | grep 2630
+  167  sudo su -
+  168  lsblk
+  169  df -h
+  170  ip addr
+  171  ollama --version
+  172  sudo su -
+  173  sudo ollama pull llama3
+  174  df -h
+  175  pwd
+  176  ls
+  177  sudo su -
+  178  ls -ltra
+  179  mkdir -p py-play-ai
+  180  cd py-play-ai/
+  181  mkdir -p day2
+  182  cd day2/
+  183  ll
+  184  chmod +x .
+  185  ll
+  186  chmod +x zero_shot.py
+  187  ll
+  188  chmod +x *.py
+  189  ll
+  190  py zero_shot.py 
+  191  python3 zero_shot.py 
+  192  cat zero_shot.py 
+  193  ollama -version
+  194  ollama --version
+  195  pip3 install ollama
+  196  python3 zero_shot.py 
+  197  df -h
+  198  ip addr
+  199  sudo su -
+  200  sudo su -
+  201  df -h
+  202  lsblk
+  203  shutdown
+  204  ip addr
+  205  df -h
+  206  lsblk
+  207  vgdisplay
+  208  sudo su -
+  209  ls
+  210  cd py-play-ai/
+  211  ls
+  212  cd day2/
+  213  ls
+  214  python3 zero_shot.py 
+  215  df -h
+  216  lsblk
+  217  sudo su -
+  218  apt update
+  219  sudo su -
+  220  hostname
+  221  pwd
+  222  cd /
+  223  sudo su -
+  224  df -h
+  225  sudo su -
+  226  docker container ls
+  227  docker container ls -a
+  228  docker ps
+  229  docker ps -a
+  230  docker container stop funny_borg
+  231  docker container ls 
+  232  docker container ls -a
+  233  docker container ls
+  234  docker container stop b8f330bf02f0
+  235  docker container ls
+  236  systemctl status docker
+  237  docker
+  238  docker images
+  239  docker container ls
+  240  docker container ls -a
+  241  docker ps
+  242  docker container run hello-world
+  243  docker images
+  244  docker container ls
+  245  docker container ls -a
+  246  docker inspect romantic_margulis
+  247  docker 
+  248  docker pull nginx
+  249  docker images
+  250  df -h
+  251  docker container run nginx
+  252  docker container --name nginx-cont-name nginx
+  253  docker container run --name nginx-cont-name nginx
+  254  docker container ls
+  255  docker container run --detach --name ngnix-cont-name nginx
+  256  docker container ls
+  257  docker container ls -a
+  258  docker container stop ngnix-cont-name
+  259  docker container ls 
+  260  docker container start romantic_margulis
+  261  docker container ls 
+  262  docker container ls -a
+  263  docker container run romantic_margulis
+  264  docker container run --name romantic_margulis
+  265  docker container run 359552f6c96c
+  266  docker container start -h
+  267  docker container start --help
+  268  docker container ls -a
+  269  docker images
+  270  docker container start romantic_margulis
+  271  docker container start 359552f6c96c
+  272  docker container ls -a
+  273  docker container start --detach b8f330bf02f0
+  274  docker container start b8f330bf02f0 -d
+  275  docker container start b8f330bf02f0
+  276  docker container ls
+  277  docker container restart b8f330bf02f0
+  278  docker container ls
+  279  docker container stop b8f330bf02f0
+  280  docker container ls
+  281  docker container ls -a
+  282  docker container start b8f330bf02f0
+  283  docker container stats b8f330bf02f0
+  284  docker container ls
+  285  docker container inspect b8f330bf02f0
+  286  docker container ls
+  287  docker container ls -a
+  288  docker container inspect 58fd35e2cb88
+  289  docker container ls -a
+  290  docker container stats ngnix-cont-name
+  291  docker container inspect 58fd35e2cb88
+  292  docker container run -d 58fd35e2cb88
+  293  docker container start 58fd35e2cb88
+  294  docker container ls
+  295  docker container inspect ngnix-cont-name
+  296  docker container ls
+  297  docker container rm ngnix-cont-name
+  298  docker container stop ngnix-cont-name
+  299  docker container rm ngnix-cont-name
+  300  docker container ls
+  301  docker container ls -a
+  302  docker container rm ngnix-cont-name
+  303  docker container rm b8f330bf02f0
+  304  docker container ls -a
+  305  docker container start funny_borg
+  306  docker container ls
+  307  docker container rm f6ae462adccb
+  308  docker container rm f6ae462adccb --force
+  309  docker container ls
+  310  docker container ls -a
+  311  docker image pull ubuntu
+  312  docker image ls
+  313  df -h
+  314  docker inspect ubuntu
+  315  docker image ls
+  316  docker container ls -a
+  317  docker container run --detach --name romantic_margulis sleep 1h
+  318  docker container run --detach helo-world-cont-name hello-world sleep 1h
+  319  docker container run --detach --name helo-world-cont-name hello-world sleep 1h
+  320  docker container run --detach --name ubuntu-cont-name ubuntu 
+  321  docker container ls -a
+  322  docker container rm d9f259013532
+  323  docker container run --detach --name ubuntu-cont-name ubuntu sleep 1h
+  324  docker container ls -a
+  325  docker container run --detach --name ubuntu-cont-name-1hr ubuntu sleep 1h
+  326  docker container ls
+  327  docker container inspect 6a2845a95e1e
+  328  docker container ls
+  329  docker container exec ubuntu-cont-name-1hr ls 
+  330  docker container exec ubuntu-cont-name-1hr pwd
+  331  docker container exec ubuntu-cont-name-1hr whoami
+  332  docker container exec ubuntu-cont-name-1hr df -h
+  333  docker container exec -i ubuntu-cont-name-1hr bash 
+  334  docker container ls
+  335  docker container exec -it ubuntu-cont-name-1hr bash 
+  336  docker image pull alpine/curl
+  337  docker image ls
+  338  docker container ls
+  339  docker container stop 6a2845a95e1e
+  340  docker container ls
+  341  docker container run --name alpine-curl-cont-name alpine/curl
+  342  docker container ls
+  343  docker container ls -a
+  344  docker container inspect alpine-curl-cont-name
+  345  docker container ls
+  346  docker container exec -i -t alpine-client-curl sh
+  347  docker container ls
+  348  docker images ls
+  349  docker image ls
+  350  docker container ls -a
+  351  docker container run --detach --name alpine-cont-name-1 alpine/curl
+  352  docker container ls
+  353  docker container ls -a
+  354  docker container run --detach --name alpine-cont-name-2 alpine/curl sleep 1h
+  355  docker container ls 
+  356  docker container exec  -it alpine-cont-name-2 bash
+  357  docker container exec  -it alpine-cont-name-2 sh
+  358  docker container inspect alpine-cont-name-2
+  359  docker container ls
+  360  docker container stop alpine-cont-name-2
+  361  docker container ls
+  362  docker container ls -a
+  363  docker container rm --force alpine-cont-name-2 alpine-cont-name-1 alpine-curl-cont-name ubuntu-cont-name-1hr ubuntu-cont-name romantic_margulis
+  364  docker container ls -a
+  365  netstat -ntlp
+  366  docker container run --detach --name nginx-server nginx
+  367  docker container ls
+  368  docker images
+  369  docker container run --detach --name alpine-client-curl alpine/curl sleep 1h
+  370  docker container ls
+  371  docker container inspect nginx-server
+  372  curl 172.17.0.2:80
+  373  netstat -nltp
+  374  ifconfig
+  375  docker container ls
+  376  docker container stop nginx-server
+  377  docker container rm nginx-server
+  378  docker container ls
+  379  docker container stop alpine-client-curl
+  380  docker container ls
+  381  docker container run --detach --name nginx-server -p 81:80 nginx
+  382  docker container ls
+  383  curl 127.0.0.1:81
+  384  netstat -ntlp
+  385  docker container ls
+  386  systemctl status docker
+  387  docker container ls
+  388  systemctl restart docker
+  389  docker container ls
+  390  docker container ls -a
+  391  docker container rm nginx-server alpine-client-curl
+  392  docker container run --detach --name nginx-server -p 81:80 --restart always nginx
+  393  docker container ls
+  394  docker container inspect nginx-server
+  395  docker container ls
+  396  systemctl restart docker
+  397  docker container ls -a
+  398  docker container update --restart no nginx-server
+  399  docker container inspect nginx-server
+  400  docker container ls
+  401  docker container stop nginx-server
+  402  docker container ls
+  403  docker container rm nginx-server
+  404  free -h
+  405  df -h
+  406  systemctl status docker
+  407  ls /
+  408  ls -a /
+  409  pwd
+  410  sudo apt update && sudo apt install git -y
+  411  git -v
+  412  git --version
+  413  git clone https://github.com/NavenC/DCA.git
+  414  ll
+  415  cd DCA/
+  416  ll -a
+  417  git status
+  418  mkdir -p dir-1
+  419  cd dir-1/
+  420  touch Dockerfile
+  421  ll
+  422  git status
+  423  git remote origin add https://github.com/NavenC/DCA.git
+  424  git remote add origin https://github.com/NavenC/DCA.git
+  425  git remote
+  426  git remote add https://github.com/NavenC/DCA.git
+  427  git remote add origin https://github.com/NavenC/DCA.git
+  428  git remote 
+  429  git remote remove origin
+  430  git remote 
+  431  git remote add origin https://github.com/NavenC/DCA.git
+  432  git remote 
+  433  git remote -v
+  434  git config user.name NavenC
+  435  git config user.email naven.cloudspace@gmail.com
+  436  git status
+  437  git add .
+  438  git status
+  439  git commit -m "Initial commit to main"
+  440  git push origin main
+  441  exit
+  442  sudo shutdown
+  443  ll
+  444  cd DCA
+  445  ll
+  446  git log
+  447  git branch
+  448  git branch --show-current
+  449  git status
+  450  echo $SHELL
+  451  cd 
+  452  ll -a
+  453  cat .bashrc
+  454  vi .bashrc
+  455  source .bashrc
+  456  cd DCA
+  457  cd
+  458  ls -la ~/.ssh
+  459  ssh-keygen -t ed25519 -C "naven.cloudspace@gmail.com"
+  460  ls -la ~/.ssh
+  461  eval "$(ssh-agent -s)"
+  462  ssh-add ~/.ssh/id_ed25519
+  463  cat ~/.ssh/id_ed25519.pub
+  464  ssh -T git@github.com
+  465  cd DCA
+  466  git push origin main
+  467  git remote -v
+  468  git remote remove origin
+  469  git remote -v
+  470  git remote 
+  471  git remote add origin git@github.com:NavenC/DCA.git
+  472  git remote -v
+  473  git push --all
+  474  git switch -c lab/basic-dockerfile
+  475  ll
+  476  mv dir-1 basic-docerfile
+  477  ll -a
+  478  ll
+  479  cd DCA
+  480  git status
+  481  cd DCA
+  482  cd
+  483  mkdir -p from-zen-local
+  484  cd from-zen-local/
+  485  cd basic-dockerfile/
+  486  systemctl status docker
+  487  docker built -t basic-dockerfile-img .
+  488  ll
+  489  docker image built t basic-dockerfile-img .
+  490  docker build --help
+  491  docker image --help
+  492  docker image build --help
+  493  docker image built -t "name:basic-dockerfile-img" .
+  494  docker image build --tag "name:basic-dockerfile-img" .
+  495  ls
+  496  ll 
+  497  docker image build -t "name:basic-dockerfile-img" .
+  498  docker images
+  499  docker image rm name
+  500  docker image rm basic-dockerfile-img
+  501  docker image rm 16e0bcb20e81
+  502  docker image build -t basic-dockerfile-img .
+  503  docker images
+  504  docker container run --detach --port 8080:80 --name basic-dockerfile-cont basic-dockerfile-img
+  505  docker container run --detach -p 8080:80 --name basic-dockerfile-cont basic-dockerfile-img
+  506  docker container ls
+  507  docker inspect 9b18d58307bf
+  508  docker container ls
+  509  docker container exec -it 9b18d58307bf bash
+  510  docker container exec -it 9b18d58307bf sh
+  511  docker container ls
+  512  docker container stop basic-dockerfile-img
+  513  docker container stop basic-dockerfile-cont
+  514  docker container ls
+  515  docker container ls -a
+  516  df -h
+  517  docker container ls
+  518  docker container exec -it 18c1dcded160 sh
+  519  docker container ls
+  520  docker container stop tmp-nginx
+  521  docker images
+  522  docker container run --name tmp-nginx nginx
+  523  docker images
+  524  docker container ls
+  525  docker container exec -it copy-run-cont-1 bash
+  526  docker container stop copy-run-cont-1
+  527  docker container ls
+  528  docker container ls -a
+  529  docker container run --detach --name play-ubuntu ubuntu:latest sleep 3600
+  530  docker container la
+  531  docker container ls
+  532  docker container exec -it play-ubuntu bash
+  533  docker container ls
+  534  docker container stop play-ubuntu
+  535  ll
+  536  cd DCA/lab-2/ping/
+  537  ll
+  538  docker image build -t ubuntu-ping .
+  539  docker images
+  540  docker container run --name ping-google ubuntu-ping
+  541  docker container la
+  542  docker container ls
+  543  docker container ls -a
+  544  docker container rm ping-google play-ubuntu tmp-nginx basic-dockerfile-cont
+  545  docker container ls -a
+  546  cd ..
+  547  cd ../3-lab/
+  548  ll
+  549  cd 1/
+  550  docker image build -t copy-run-1 .
+  551  ls ../
+  552  ll ../
+  553  cp ../Naven.png ../Naven.tar .
+  554  ll
+  555  vi Dockerfile 
+  556  docker image build -t copy-run-1 .
+  557  docker inspect copy-run-1
+  558  docker history copy-run-1
+  559  docker images
+  560  docker run --name copy-run-cont-1 copy-run-1 sleep 3600
+  561  cd ..
+  562  ll
+  563  mkdir -p 2
+  564  ll
+  565  cd ..
+  566  ll
+  567  mv -r 4-lab/* 3-lab/2/add-run
+  568  mv 4-lab/* 3-lab/2/add-run
+  569  mv --help
+  570  mv 4-lab/* -t 3-lab/2/add-run
+  571  mkdir -p 3-lab/2/add-run
+  572  mv 4-lab/* -t 3-lab/2/add-run
+  573  cd 3-lab/2/add-run
+  574  docker image build -t add-run-1 .
+  575  docker container run --detach -it --name add-run-1-cont add-run-1 sleep 3600
+  576  docker container exec -it add-run-1-cont bash
+  577  docker containers ls
+  578  docker container ls
+  579  docker container run --name no-override-cmd override-cmd-img
+  580  docker images
+  581  docker container ls -a
+  582  ll
+  583  cd DCA/4-lab/override-cmd/
+  584  ll
+  585  cat Dockerfile 
+  586  docker image build -t override-cmd-img . 
+  587  docker iamges
+  588  docker images
+  589  docker history override-cmd-img
+  590  docker container run --name override-cmd-cont override-cmd-img sleep 360
+  591  docker container ls -a
+  592  cd ../entrypoinnt-instruction/
+  593  ll
+  594  docker image build -t entrypoint-img .
+  595  docker images
+  596  df -h
+  597  docker container run --name entrypoint-cont entrypoint-img google.com
+  598  docker container run --name entrypoint-cont entrypoint-img sleep 360
+  599  docker container run --name entrypoint-cont --entrypoint sleep 360 entrypoint-img 
+  600  docker container run --name entrypoint-cont --entrypoint "sleep 360" entrypoint-img 
+  601  docker container run --name entrypoint-override-cont --entrypoint "sleep 360" entrypoint-img 
+  602  docker container run --name entrypoint-override-cont --entrypoint "curl www.google.com" entrypoint-img 
+  603  docker container ls
+  604  docker container ls -a
+  605  docker container run --name entrypoint-override-cont-1 --entrypoint "curl www.google.com" entrypoint-img 
+  606  docker container run --name entrypoint-override-cont-2 --entrypoint "ls /" entrypoint-img 
+  607  docker container run --name entrypoint-override-cont-3 --entrypoint "ls -l" entrypoint-img 
+  608  docker container run --name entrypoint-override-cont-3 --entrypoint "pwd" entrypoint-img 
+  609  docker container run --name entrypoint-override-cont-4 --entrypoint "pwd" entrypoint-img 
+  610  docker images
+  611  docker container ls
+  612  docker container ls -a
+  613  cd DCA/5-lab/workdir/
+  614  ll
+  615  docker image build -t witout-workdir .
+  616  docker images
+  617  docker container run --detach --name witout-workdir-cont witout-workdir
+  618  docker container exec -it witout-workdir-cont bash
+  619  docker container ls
+  620  ll
+  621  cp Dockerfile Dockerfile-witout-workdir
+  622  ll
+  623  vi Dockerfile
+  624  rm Dockerfile
+  625  ll
+  626  docker image build -t wit-workdir .
+  627  docker history wit-workdir
+  628  docker images
+  629  docker container run --detach --name wit-workdir-cont wit-workdir sleep 3600
+  630  docker container exec -it wit-workdir-cont bash
+  631  cd ../expose-inst/
+  632  ll
+  633  docker image build -t expose-img .
+  634  docker container inspect expose-img
+  635  docker image history expose-img
+  636  docker images
+  637  docker container run --detach --name expose-cont expose-img 
+  638  docker container inspect expose-cont
+  639  docker container ls
+  640  docker container stop wit-workdir-cont witout-workdir-cont expose-cont
+  641  docker container run --detach --name expose-cont -p 8080:80 expose-img 
+  642  docker container run --detach --name expose-cont-1 -p 8080:80 expose-img 
+  643  docker container inspect expose-cont-1
+  644  curl localhost:8080
+  645  docker container ls
+  646  docker container stop expose-cont-1
+  647  df -h
+  648  docker container run --detach --name expose-cont-2 -P expose-img 
+  649  docker container ls
+  650  docker container inspect expose-cont-2
+  651  docker container ls
+  652  docker container stop expose-cont-2
+  653  cd DCA/6-lab/arg-instr/
+  654  ll
+  655  docker image build -t arg-instr-img .
+  656  docker image build --build-args CONFIG_VERSION=9.9.9 arg-overide-instr-img .
+  657  docker image build --build-args CONFIG_VERSION=9.9.9 -t arg-overide-instr-img .
+  658  docker build --build-args CONFIG_VERSION=9.9.9 -t arg-overide-instr-img .
+  659  docker image build --build-arg CONFIG_VERSION=9.9.9 -t arg-overide-instr-img .
+  660  docker container ls
+  661  docker container run --deatch --name arg-overide-cont arg-overide-instr-img 
+  662  docker container run --detach --name arg-overide-cont arg-overide-instr-img 
+  663  docker container exec -it arg-overide-cont bash
+  664  docker container la
+  665  docker container ls
+  666  docker container stop arg-overide-cont
+  667  cd ../env-instr/
+  668  ll
+  669  docker image build -t env-instr-img .
+  670  docker container run --name env-instr-cont env-instr-img
+  671  docker container run --env learner="Naveen Gaddam" --name env-overide-instr-cont env-instr-img
+  672  cd ../label-instr/
+  673  docker image build -t label-instr-img .
+  674  docker image inspect label-instr-img
+  675  docker images
+  676  docker images --filter "label=Name='Naveen Gaddam'"
+  677  docker images --filter label=Name="Naveen Gaddam"
+  678  df -h
+  679  docker container ls
+  680  docker images
+  681  docker images | wc -l
+  682  docker image prune
+  683  docker images | wc -l
+  684  docker image prune -a
+  685  docker images | wc -l
+  686  docker system df
+  687  docker container run --help
+  688  docker images
+  689  docker container run -dt --name busybox-cont busybox sh 
+  690  docker container ls
+  691  docker container inspect busybox-cont
+  692  cd ../docker-health/check-other-cont-health/
+  693  ll
+  694  docker image build -t monitor-health-cont .
+  695  docker container run -dt --name monitor-health monitor-health-cont sh
+  696  docker container ls
+  697  docker container inspect monitor-health
+  698  echo $?
+  699  ping -c1 google.com
+  700  echo $?
+  701  ping -c1 123.234.123.123
+  702  echo $?
+  703  docker container ls
+  704  docker container stop busybox-cont
+  705  docker container ls
+  706  docker container inspect monitor-health-cont
+  707  docker container ls
+  708  docker container inspect monitor-health
+  709  docker images
+  710  docker run -dt --name health-chk-4m-cli --health-cmd "curl -f http://localhost" busybox sh
+  711  docker container ls
+  712  docker inspect health-chk-4m-cli
+  713  docker container ls
+  714  docker container stop health-chk-4m-cli
+  715  docker container run -dt --name health-chk-4m-cli-1 --health-cmd "curl -f http://localhost" --health-interval=5s busybox sh
+  716  docker container ls
+  717  docker container run -dt --name health-chk-4m-cli-2 --health-cmd "curl -f http://localhost" --health-retries=1 --health-interva=5s busybox sh
+  718  docker container run -dt --name health-chk-4m-cli-2 --health-cmd "curl -f http://localhost" --health-retries=1 --health-interval=5s busybox sh
+  719  docker container ls
+  720  curl asdfghj.erty.in
+  721  curl dexter.kplabs.in/test
+  722  curl -f dexter.kplabs.in/test
+  723  curl -f dexter.kplabs.in/test | exit 1
+  724  curl -f dexter.kplabs.in/test || exit 1
+  725  ll
+  726  docker images
+  727  docker container run -dt --name busybox-orig busybox
+  728  docker container ls
+  729  docker container stop health-chk-4m-cli-1 health-chk-4m-cli-2
+  730  docker container ls
+  731  docker container exec -it busybox-orig sh
+  732  docker container ls
+  733  docker container commit busybox-orig busybox-cust
+  734  docker images
+  735  docker container run -dt --name busybox-cust-1 busybox-cust
+  736  docker container exec -it busybox-cust-1 sh
+  737  docker container ls
+  738  docker container inspect busybox-cust-1
+  739  docker container ls
+  740  docker inspect busybox
+  741  docker container ls
+  742  docker container commit --change='CMD [sleep, 3600]' busybox-cust-1
+  743  docker images
+  744  docker container ls
+  745  docker container commit --change='CMD [sleep, 3600]' busybox
+  746  docker commit --change='CMD [sleep, 3600]' busybox
+  747  docker image commit --change='CMD [sleep, 3600]' busybox
+  748  docker inspect 36fbd97f8c35
+  749  ll
+  750  docker images
+  751  docker image pull ubuntu
+  752  docker images
+  753  docker image history ubuntu
+  754  docker container run -dt --name flaten-ubuntu ubuntu
+  755  docker container ls
+  756  docker export flaten-ubuntu > flaten-ubuntu.tar
+  757  ll
+  758  ls -l flaten-ubuntu.tar 
+  759  cat flaten-ubuntu.tar 
+  760  clear
+  761  ll
+  762  cat flaten-ubuntu.tar | docker import - flaten-ubuntu:latest
+  763  docker images
+  764  docker image history flaten-ubuntu
+  765  docker run -d -p 5000:5000 --restart always --name registry registry:3
+  766  docker images
+  767  docker inspect registry
+  768  docker container ls
+  769  docker container stop flaten-ubuntu
+  770  ifconfi
+  771  ifconfig
+  772  docker container ls
+  773  docker container run exec -it registry bash
+  774  docker container run exec -it registry sh
+  775  docker container exec -it 57bd26b09cee bash
+  776  docker container exec -it registry bash
+  777  docker container exec -it registry sh
+  778  docker images
+  779  docker image prune
+  780  docker images
+  781  docker tag flaten-ubuntu:latest localhost:5000/flaten-ubuntu
+  782  docker images
+  783  docker push localhost:5000/flaten-ubuntu
+  784  docker images
+  785  docker image rm localhost:5000/flaten-ubuntu
+  786  docker images
+  787  docker image pull localhost:5000/flaten-ubuntu
+  788  docker images
+  789  docker login
+  790  cat /home/naven/.docker/config.json
+  791  docker images
+  792  docker tag monitor-health-cont naven117/monitor-health-cont:v1
+  793  docker images
+  794  docker push naven117/monitor-health-cont
+  795  docker push naven117/monitor-health-cont:v1
+  796  docker container ls | grep -i monitor-health-cont
+  797  docker container ls -a | grep -i monitor-health-cont
+  798  docker container rm monitor-health
+  799  docker container ls -a | grep -i monitor-health-cont
+  800  docker image rm naven117/monitor-health-cont
+  801  docker image rm naven117/monitor-health-cont:v1
+  802  docker images
+  803  docker image pull naven117/monitor-health-cont:v1
+  804  docker images
+  805  df -h
+  806  free -h
+  807  docker search nginx
+  808  docker search nginx --limit 5
+  809  docker search nginx --filter "is-official=true"
+  810  docker export --help
+  811  cd DCA/6-lab/mv-img-acros-host/
+  812  ll
+  813  docker image build -t send-doc-img .
+  814  docker images
+  815  docker save send-doc-img > send-doc-img.tar
+  816  ll
+  817  docker image rm send-doc-img
+  818  docker images
+  819  docker load < send-doc-img.tar 
+  820  docker images
+  821  ifconfig
+  822  docker network ls
+  823  docker inspect bridge
+  824  docker container ls
+  825  docker network inspect host
+  826  docker inspect host
+  827  docker container run -dt --name nw-hostDriver-cont ubuntu
+  828  docker container ls
+  829  docker inspect host
+  830  docker container ls
+  831  docker container stop nw-hostDriver-cont
+  832  docker container run -dt --name nw-hostDriver-cont --network host ubuntu
+  833  docker container run -dt --name nw-hostDriver-cont-1 --network host ubuntu
+  834  docker network inspect host
+  835  brctl show
+  836  docker container ls
+  837  sudo apt update
+  838  sudp apt install bridge-utils -y
+  839  sudo apt install bridge-utils -y
+  840  brctl show
+  841  docker network inspect bridge
+  842  docker network ls
+  843  docker container ls
+  844  docker container inspect bridge02
+  845  ifconfig
+  846  df -h
+  847  free -h
+  848  ifconfig
+  849  docker container ls
+  850  docker network ls
+  851  docker container run -dt --name bridge01 ubuntu
+  852  docker container ls
+  853  docker container run -dt --name bridge02 ubuntu
+  854  docker container ls
+  855  docker container exec -it bridge01 bash
+  856  brctl show
+  857  docker container ls
+  858  docker container stop bridge01 bridge02
+  859  docker network inspect bridge
+  860  docker container ls
+  861  docker container ls
+  862  docker container stop nw-host-cont
+  863  docker container rm nw-host-cont
+  864  docker container run -dt --name nw-host-cont --network host ubuntu
+  865  docker container inspect nw-host-cont
+  866  docker container ls -a
+  867  docker container start bridge01
+  868  docker container ls
+  869  docker container exec -it bridge01 bash
+  870  netstat -ntlp
+  871  docker conntainer ls
+  872  docker container ls
+  873  docker container exec -it nw-host-cont bash
+  874  netstat -ntlp
+  875  docker network create --driver bridge bridge-naven-doc 
+  876  docker network ls
+  877  docker network inspect bridge-naven-doc
+  878  docker network create bridge-driver-as-default
+  879  docker network ls
+  880  docker network inspect bridge-driver-as-default
+  881  ifconfig
+  882  brctl show
+  883  docker network ls
+  884  docker container run -dt --name custom-bridge-nw-01 --network bridge-naven-doc ubuntu
+  885  docker container run -dt --name custom-bridge-nw-02 --network bridge-naven-doc ubuntu
+  886  brctl show
+  887  docker network inspect bridge-naven-doc
+  888  docker container ls
+  889  docker container exec -it custom-bridge-nw-01 bash
+  890  docker container ls -a
+  891  docker container start bridge01
+  892  docker container exec -it bridge01 bash
+  893  docker container ls 
+  894  docker container stop custom-bridge-nw-02 custom-bridge-nw-01 bridge01
+  895  docker network ls
+  896  docker container run -dt --name nw-host-cont ubuntu
+  897  docker conntainer ls
+  898  docker container ls
+  899  docker network ls
+  900  docker container run -dt --name nw-none-dock --network none alpine
+  901  docker container ls
+  902  docker container exec -it nw-none-dock ash
+  903  docker image inspect ngnix
+  904  docker inspect ngnix
+  905  docker image inspect ubuntu
+  906  docker image inspect nginx
+  907  docker images
+  908  docker images | grep -i nginx
+  909  docker image pull nginx
+  910  docker image inspect nginx
+  911  docker container run -dt --name capt-p-nginx-cont -P nginx
+  912  docker container ls
+  913  curl localhost:32768
+  914  docker container run -dt --name to-be-linked-cont busybox
+  915  docker container run -dt --name cont-linked-dock --link to-be-linked-cont:to-be-linked-cont busybox
+  916  docker container ls
+  917  docker container exec -it cont-linked-dock sh
+  918  history
+  919  history --help
+  920  history > 20261221.txt
